@@ -1,2 +1,8 @@
-# sorkh-prototype-1b9981a8
-۱. معرفی محصول: پلتفرم ابری آرک‌فلو برای طراحی داخ — built with Sorkh.app
+# ۱. معرفی محصول: پلتفرم ابری آرک‌فلو برای طراحی داخ
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
